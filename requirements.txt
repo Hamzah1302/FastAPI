@@ -1,0 +1,7 @@
+tensorflow-cpu
+fastapi
+uvicorn
+python-multipart
+numpy
+pillow
+h5py
